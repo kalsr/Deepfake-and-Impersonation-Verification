@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airlines Ground Stop Cyber Attack Detection Studio | Kalsnet</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+            color: #00e6ff;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            font-size: 18px;
+            color: #cceeff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.08);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            background: rgba(0,230,255,0.10);
+            transform: translateY(-3px);
+        }
+
+        .card h2 {
+            color: #00ffff;
+            font-size: 23px;
+            margin-top: 0;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(0,230,255,0.35);
+            padding-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #d9faff;
+            margin-bottom: 0;
+        }
+
+        .launch-section {
+            text-align: center;
+            padding: 30px 20px 45px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 13px 28px;
+            background: #00e6ff;
+            color: #071b22;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #00bcd4;
+            transform: scale(1.04);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #aaa;
+            background: rgba(0,0,0,0.15);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 27px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+
+            .card h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Deepfake-Verification-Platform</h1>
+    <p class="subtitle">
+        Kalsnet (KNet) Consulting Group | AI | Cybersecurity | Agentic AI | Graph Theory
+    </p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Application Overview</h2>
+        <p>
+            The Deepfake and Impersonation Verification Console is a decision support prototype developed by Randy Singh of Kalsnet (KNet) Consulting Group. It helps an organization decide whether to trust a voice call, a video call, a recorded media file or a remote job interview. The concern is that the person on the other end may not be who they claim to be. They could be using a cloned voice, a face swap, a generated video or a spoofed phone number.
+
+The app does not try to detect deepfakes on its own. It takes several independent pieces of evidence, combines them into one risk score from 0 to 100 that can be explained, and then recommends one of three actions: Proceed, Hold and verify, or Block and escalate. The idea behind it is that no single signal should ever decide the outcome.
+
+ The Problem It Addresses
+
+Attackers now use generative tools to sound or look like trusted people. A common pattern is a caller who claims to be a commander, an executive or a known vendor and urgently asks for a funds transfer, login credentials or a change to orders. Hiring is another target. Fraudulent applicants use live face swaps and voice clones in remote interviews to get insider access. Detection tools on their own make mistakes, so organizations need a structured process that weighs several kinds of evidence and makes staff verify before they act.
+
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>The Problem It Addresses</h2>
+        <p>
+            Attackers now use generative tools to sound or look like trusted people. A common pattern is a caller who claims to be a commander, an executive or a known vendor and urgently asks for a funds transfer, login credentials or a change to orders. Hiring is another target. Fraudulent applicants use live face swaps and voice clones in remote interviews to get insider access. Detection tools on their own make mistakes, so organizations need a structured process that weighs several kinds of evidence and makes staff verify before they act.
+
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>How It Works</h2>
+        <p>
+            Every case follows the same path. The analyst captures the evidence, which is the media file and the caller ID. The app then runs several checks: a content credential check on the media, liveness and artifact detection, an out of band callback to the real person, and an analyst review of behavioral red flags. All of these feed into a risk fusion engine that produces a weighted score. The score maps to a decision, and the result is saved in a report and an audit trail.
+.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>The Seven Evidence Signals</h2>
+        <p>
+            The app turns each piece of evidence into a risk value between 0 (safe) and 1 (maximum risk).
+
+Content provenance uses the C2PA standard, which attaches a cryptographically signed record of origin to a media file. Valid credentials count as no risk. Missing credentials count as moderate risk, because most media today has none. Invalid credentials count as maximum risk, because they suggest the file was tampered with.
+
+Out of band confirmation means the verifier ends the session and calls the person back on a number from a trusted directory, never a number the caller supplied. A confirmed callback means no risk, a callback that was never attempted means fairly high risk, and a failed callback means maximum risk.
+
+Liveness measures how confident detectors are that a real human is present right now, based on voice and, for video, face. Face liveness is ignored on voice only calls.
+
+Artifact score measures traces of synthesis, such as spectral gaps in audio or blending seams in video.
+
+Metadata consistency checks whether the time, device, location and codec information in a file agree with each other.
+
+Behavior anomaly is the analyst's rating of red flags such as requests for secrecy, pressure to skip normal process, or new payment details.
+
+Caller ID match records whether the incoming number matches the directory entry. It is a weak signal because numbers are easy to spoof.
+
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>The Scoring Model</h2>
+        <p>
+            The score is built in five steps.
+
+First, each signal is converted into its risk value. Missing numeric values default to 0.5, so missing evidence is never treated as safe.
+
+Second, the risk values are combined into a base score using fixed weights. Out of band confirmation carries 25 points because it is the hardest signal for an attacker to fake. Provenance carries 20. Liveness and artifacts carry 15 each. Metadata and behavior carry 10 each. Caller ID carries only 5.
+
+Third, an impact multiplier raises the score for higher consequence requests. A routine request uses a factor of 1.00, a credential request 1.15, an orders change 1.20 and a funds transfer 1.25. Each step of urgency above level 1 adds another 0.03, because manufactured urgency is a classic social engineering tactic.
+
+Fourth, hard rules override the arithmetic. Invalid credentials push the score to at least 70. A failed callback pushes it to at least 80. A confirmed callback together with valid credentials caps the score at 40, so strong independent proof cannot be outvoted by a noisy detector.
+
+Fifth, the final score is placed in a decision band. Below 30 means Proceed, 30 to 59 means Hold and verify, and 60 or above means Block and escalate.
+
+The app also reports evidence completeness, which is the share of the seven signals that were actually observed. A low risk score with low completeness tells the analyst the assurance is weak and more evidence is needed.
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>The Main Screens</h2>
+        <p>
+           The app is organized into seven tabs.
+
+Guide and concepts explains deepfakes, C2PA, out of band checks, liveness and applicant screening. It includes flow diagrams, a field dictionary and every formula used in the scoring.
+
+Data lets the user either generate labeled synthetic cases, with settings for the number of cases, the share of deepfake attempts and a random seed for repeatable demos, or upload a real CSV file. Uploaded files are checked, and any missing columns are filled with cautious defaults.
+
+Single case is an interactive form for scoring one live call or interview. It shows a colored decision card, a chart of how much each signal contributed, and a step by step worked calculation that the analyst can follow line by line.
+
+Dashboard scores the whole data set and shows decision counts, a risk score distribution, average risk by claimed role and a filterable results table. When the data carries ground truth labels, it also reports precision, recall, F1, accuracy, false positive rate and a confusion matrix at a threshold the user can adjust.
+
+Media provenance accepts an image, audio or video file. It computes a SHA256 fingerprint, looks for C2PA manifests, scans the metadata for known AI generator names such as Midjourney, DALL-E, Sora and ElevenLabs, and reads the image's software tag. The resulting C2PA status can be sent straight into the single case form.
+
+Out of band guides the analyst through a callback. It generates a one time challenge code to read aloud, records the channel used and the outcome, keeps a log, and updates the matching case automatically.
+
+Reports exports results as CSV, plain text, Word or PDF. It can also open and display an existing result file in any of those formats.
+
+</p>
+    </div>
+
+    <div class="card">
+        <h2>Tools and Technologies Used</h2>
+        <p>
+            he app is written in Python and runs as a web interface built with Streamlit. Pandas and NumPy handle data and calculations. Altair draws the interactive charts, and Graphviz DOT defines the workflow diagrams, which Streamlit renders in the browser.
+
+Several libraries are optional, so the app still runs without them. The c2pa python library validates content credentials cryptographically. Pillow reads image metadata. python-docx reads and writes Word files. pypdf reads PDF files, and fpdf2 creates PDF reports. The standard hashlib and secrets modules provide file fingerprints and secure challenge codes.
+
+        </p>
+    </div>
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Real World Benefits</h2>
+        <p>
+            The app helps prevent fraud. Funds transfers and credential requests get the most scrutiny, which directly targets business email compromise and voice cloning scams that have cost organizations large sums.
+
+It enforces a verification habit. Holding or blocking risky requests until a callback is done builds the most effective defense, independent confirmation, into everyday work.
+
+It makes decisions explainable. Every score comes with its top contributing reasons, the rules that were applied and a full worked calculation, which supports audits, investigations and accountability.
+
+It resists single points of failure. Combining provenance, liveness, artifacts, metadata, behavior and callbacks means one fooled detector or one spoofed number cannot carry an attacker through.
+
+It protects hiring. The same engine scores remote interviews, which helps recruiting teams catch applicants who use face swaps or voice clones to gain insider access.
+
+It supports measurement and tuning. Synthetic labeled data and the quality metrics let teams test thresholds, see the trade off between catching deepfakes and raising false alarms, and adjust before going live.
+
+It fits standard reporting. The Word, PDF, text and CSV exports let results go into security briefings, case files and compliance records without extra work.
+
+It suits training. The guide tab, diagrams and synthetic scenarios make it a good teaching tool for staff who need to recognize impersonation tactics.
+
+
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Operational Limitations and Security Considerations</h2>
+        <p>
+            This is a prototype. The liveness and artifact scores are typed in as inputs here, while in a real deployment they would come from accredited detection models. The weights, thresholds and multipliers are reasonable starting values but should be calibrated against real incident data. Without the c2pa python library installed, the app can notice that content credential markers are present but cannot validate them cryptographically, so it treats that media as Missing rather than Valid. Finally, the app supports human judgment and does not replace it. The final call to proceed, hold or block remains with the analyst and the security office.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Overall Value</h2>
+        <p>
+            The Deepfake and Impersonation Verification Console turns a hard and growing threat into a clear, repeatable decision process. It doesn't rely on any single deepfake detector. Instead, it combines independent evidence such as content credentials, callbacks to trusted numbers, liveness checks, media artifacts, metadata, behavior and caller ID into one risk score that anyone can follow and explain. Because the stakes of each request are built into the score, a funds transfer or credential request gets stronger scrutiny than a routine call. The hard rules stop one misleading signal from deciding the outcome.
+
+For an organization, this means fewer successful impersonation scams and better protection during remote hiring. Every decision also leaves a transparent audit trail for reviews and investigations. The app doubles as a training and testing tool, so teams can learn the warning signs, tune thresholds on synthetic data and show leadership measurable results. It is a practical bridge between today's imperfect detection technology and the disciplined verification habits that actually stop attackers..
+        </p>
+    </div>
+
+    <div class="launch-section">
+        <h2>Launch Application</h2>
+        <p>Access to Deepfake-Verification-Platform demonstration.</p>
+        <a href="https://6kjwwtf5ln64xrdg37233f.streamlit.app/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">Launch Deepfake-Verification-Platform demonstration</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Kalsnet (KNet) Consulting Group | AI-Powered Cyber Defense Solutions
+</footer>
+
+</body>
+</html>
